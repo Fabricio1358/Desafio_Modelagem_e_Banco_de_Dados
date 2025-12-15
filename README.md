@@ -42,6 +42,7 @@ O sistema possui 3 entidades principais:
 
 ## Imagem dos esquemas do banco de dados
 
+```mermaid
 erDiagram
     CLIENTES ||--o{ VENDAS : realiza
     CLIENTES {
