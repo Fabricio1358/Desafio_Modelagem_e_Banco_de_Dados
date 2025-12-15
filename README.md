@@ -23,6 +23,7 @@ O sistema possui 3 entidades principais:
 ### Clientes
 
 - GET `/clientes` - Lista todos
+- GET `/clientes/:id` - Lista cliente específico
 - POST `/clientes` - Cria novo
 - PUT `/clientes/:id` - Atualiza dados
 - DELETE `/clientes/:id` - Remove
@@ -30,6 +31,7 @@ O sistema possui 3 entidades principais:
 ### Produtos
 
 - GET `/produtos` - Lista todos
+- GET `/produtos/:id` - Lista produto específico
 - POST `/produtos` - Cria novo
 - PUT `/produtos/:id` - Atualiza
 - DELETE `/produtos/:id` - Remove
@@ -37,8 +39,11 @@ O sistema possui 3 entidades principais:
 ### Vendas
 
 - GET `/vendas` - Lista todas
+- GET `/vendas/:id` - Lista venda específica
 - POST `/vendas` - Registra venda (Requer array 'itens')
 - DELETE `/vendas/:id` - Cancela/Remove venda
+
+Vendas não possuí qualquer tipo de atualização afim de profissionalidade
 
 ## Imagem dos esquemas do banco de dados
 
